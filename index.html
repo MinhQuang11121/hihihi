@@ -10,7 +10,9 @@
         padding: 0;
         height: 100%;
         overflow: hidden;
-        background: #ffffff; /* NỀN TRẮNG */
+
+        /* NỀN SÁNG – MINIMAL – HỢP TRÁI TIM */
+        background: linear-gradient(180deg, #ffffff, #fff6fb);
         font-family: 'Poppins', sans-serif;
     }
 
@@ -34,14 +36,16 @@
         transform: translate(-50%, -50%);
         color: #ff2f92;
         font-size: 32px;
-        font-weight: bold;
-        text-shadow: 
-            0 0 10px #ff4fa3,
-            0 0 20px #ff4fa3,
-            0 0 40px #ff1e6e;
+        font-weight: 600;
+
+        /* Glow nhẹ – hợp nền sáng */
+        text-shadow:
+            0 0 6px rgba(255, 80, 150, 0.4),
+            0 0 14px rgba(255, 80, 150, 0.3);
+
         z-index: 10;
         pointer-events: none;
-        letter-spacing: 2px;
+        letter-spacing: 1.5px;
     }
 </style>
 </head>
